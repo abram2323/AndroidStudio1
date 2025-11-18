@@ -25,13 +25,23 @@
         android:dividerHeight="1dp"
         android:background="#E6E6E6" />
 
+    <Button
+        android:id="@+id/btnSalir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Salir"
+        android:layout_margin="8dp"
+        android:backgroundTint="#D32F2F"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
     <TextView
         android:id="@+id/textoInfo"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
         android:gravity="center"
-        android:text="TOCA UNA OPCIÓN"
+        android:text="TOCA LA OPCIÓN QUE QUIERAS"
         android:textStyle="bold"
         android:textSize="14sp"
         android:textColor="#D32F2F" />
